@@ -1,66 +1,55 @@
-ï»¿# Profissional 2027
+[![arckhe-profissional2027x — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-profissional2027x/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Profissional 2027
 
+Programa gratuito de formação de **Implementadores de Soluções de IA** para pequenas e médias empresas brasileiras.
 
-Programa gratuito de formaêÂ§êÂ£o de **Implementadores de SoluêÂ§êÂµes de IA** para pequenas e mêÂ©dias empresas brasileiras.
+Construído pela comunidade [arckhe.vip](https://arckhe.vip) e publicado em texto direto e prático na plataforma [https://linnoff88-dev.github.io/arckhe-profissional2027x](https://linnoff88-dev.github.io/arckhe-profissional2027x).
 
-ConstruêÂ­do pela comunidade [ARCKHÉ.vip](https://ARCKHÉ.vip) e publicado em texto direto e prêÂ¡tico na plataforma [ARCKHÉ AI](https://ARCKHÉ AI).
+> *"Não ensinamos a colecionar ferramentas. Formamos profissionais para sair da curiosidade sobre IA e entrar no mercado real: diagnosticar pequenas empresas, vender soluções simples, implementar assistentes personalizados e treinar clientes para vender mais, atender melhor e trabalhar com menos burocracia."*
 
-> *"NêÂ£o ensinamos a colecionar ferramentas. Formamos profissionais para sair da curiosidade sobre IA e entrar no mercado real: diagnosticar pequenas empresas, vender soluêÂ§êÂµes simples, implementar assistentes personalizados e treinar clientes para vender mais, atender melhor e trabalhar com menos burocracia."*
-
-> *"Ferramenta êÂ© commodity. Processo êÂ© o ativo."*
+> *"Ferramenta é commodity. Processo é o ativo."*
 
 ## Sobre o programa
 
-- **ResponsêÂ¡vel e curador:** Nei Maldaner ê¢â¬â 40 anos de TI, fundador do SISNEMA (100 mil profissionais de TI formados).
-- **Modelo:** 100% gratuito, open source. O programa nêÂ£o vende; o aluno vende.
-- **DistribuiêÂ§êÂ£o:** comunidade ARCKHÉ.vip + plataforma ARCKHÉ AI + redes sociais (500k seguidores).
-- **MêÂ©todo:** **DPIA** ê¢â¬â Diagnosticar ê¢â â Processar ê¢â â Instruir ê¢â â Automatizar, com Acompanhamento como loop externo de manutenêÂ§êÂ£o.
-- **DuraêÂ§êÂ£o:** 10ê¢â¬â12 semanas, ~100 horas.
-- **CertificaêÂ§êÂ£o:** mediante entrega de 1 diagnêÂ³stico pago real + 1 piloto em PME real.
-- **Foco geogrêÂ¡fico:** Brasil, portuguêÂªs brasileiro.
+- **Responsável e curador:** Nei Maldaner — 40 anos de TI, fundador do SISNEMA (100 mil profissionais de TI formados).
+- **Modelo:** 100% gratuito, open source. O programa não vende; o aluno vende.
+- **Distribuição:** comunidade arckhe.vip + plataforma https://linnoff88-dev.github.io/arckhe-profissional2027x + redes sociais (500k seguidores).
+- **Método:** **DPIA** — Diagnosticar → Processar → Instruir → Automatizar, com Acompanhamento como loop externo de manutenção.
+- **Duração:** 10–12 semanas, ~100 horas.
+- **Certificação:** mediante entrega de 1 diagnóstico pago real + 1 piloto em PME real.
+- **Foco geográfico:** Brasil, português brasileiro.
 
 ## Curso
 
-O curso completo estêÂ¡ em HTML estêÂ¡tico (sem build, sem dependêÂªncias) na pasta `curso/`:
+O curso completo está em HTML estático (sem build, sem dependências) na pasta `curso/`:
 
-- `index.html` ê¢â¬â landing
-- `curso/trilha1/` ê¢â¬â **Fundamentos** (manifesto, tese, perfil, oportunidade)
-- `curso/trilha2/` ê¢â¬â **Diagnosticar** (D do DPIA)
-- `curso/trilha3/` ê¢â¬â **Processar** (P do DPIA)
-- `curso/trilha4/` ê¢â¬â **Instruir** (I do DPIA)
-- `curso/trilha5/` ê¢â¬â **Automatizar** (A do DPIA)
-- `curso/trilha6/` ê¢â¬â **AplicaêÂ§êÂ£o** (venda, contrato, sustentaêÂ§êÂ£o)
+- `index.html` — landing
+- `curso/trilha1/` — **Fundamentos** (manifesto, tese, perfil, oportunidade)
+- `curso/trilha2/` — **Diagnosticar** (D do DPIA)
+- `curso/trilha3/` — **Processar** (P do DPIA)
+- `curso/trilha4/` — **Instruir** (I do DPIA)
+- `curso/trilha5/` — **Automatizar** (A do DPIA)
+- `curso/trilha6/` — **Aplicação** (venda, contrato, sustentação)
 
-## PrincêÂ­pios
+## Princípios
 
-1. **Ferramenta êÂ© commodity. Processo êÂ© o ativo.**
-2. DiagnêÂ³stico antes de implementaêÂ§êÂ£o. Sem baseline assinado, nêÂ£o hêÂ¡ projeto.
-3. Mercado tripartite: diagnêÂ³stico pago + projeto fixo + manutenêÂ§êÂ£o recorrente.
-4. Human-in-the-loop em 4 nêÂ­veis (Assistir, Co-piloto, Autopiloto-com-exceêÂ§êÂµes, AutêÂ´nomo).
-5. Treinamento do cliente entra no contrato, nêÂ£o êÂ© venda extra.
-6. ClêÂ¡usula de transiêÂ§êÂ£o sem lock-in em todo contrato (princêÂ­pio anti-dependêÂªncia).
-7. Stack componêÂ­vel, sobrevive êÂ  troca de modelo.
+1. **Ferramenta é commodity. Processo é o ativo.**
+2. Diagnóstico antes de implementação. Sem baseline assinado, não há projeto.
+3. Mercado tripartite: diagnóstico pago + projeto fixo + manutenção recorrente.
+4. Human-in-the-loop em 4 níveis (Assistir, Co-piloto, Autopiloto-com-exceções, Autônomo).
+5. Treinamento do cliente entra no contrato, não é venda extra.
+6. Cláusula de transição sem lock-in em todo contrato (princípio anti-dependência).
+7. Stack componível, sobrevive à troca de modelo.
 
-## LicenêÂ§a
+## Licença
 
-ConteêÂºdo livre para uso, adaptaêÂ§êÂ£o e redistribuiêÂ§êÂ£o por qualquer pessoa ou comunidade.
+Conteúdo livre para uso, adaptação e redistribuição por qualquer pessoa ou comunidade.
 
-<!-- ARCKHÉ-backlink:v1 -->
+<!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/112-profissional-2027-implementadores-de-ia-para-pmes/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-profissional2027x/cursos/112-profissional-2027-implementadores-de-ia-para-pmes/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-profissional2027x/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-profissional2027x/cursos/)
+<!-- /arckhe-backlink:v1 -->
