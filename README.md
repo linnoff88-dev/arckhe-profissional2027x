@@ -49,7 +49,7 @@ Conteúdo livre para uso, adaptação e redistribuição por qualquer pessoa ou 
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-profissional2027x/cursos/112-profissional-2027-implementadores-de-ia-para-pmes/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-profissional2027x/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-profissional2027x/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-profissional2027x/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-profissional2027x/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-profissional2027x/)
 <!-- /arckhe-backlink:v1 -->
