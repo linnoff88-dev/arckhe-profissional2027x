@@ -4,7 +4,7 @@
 
 Programa gratuito de formação de **Implementadores de Soluções de IA** para pequenas e médias empresas brasileiras.
 
-Construído pela comunidade [arckhe.vip](https://arckhe.vip) e publicado em texto direto e prático na plataforma [https://linnoff88-dev.github.io/arckhe-profissional2027x](https://linnoff88-dev.github.io/arckhe-profissional2027x).
+Construído pela comunidade [arckhe.vip](https://arckhe.vip) e publicado em texto direto e prático na plataforma [https://linnoff88-dev.github.io/arckhe-profissional2027x/](https://linnoff88-dev.github.io/arckhe-profissional2027x/).
 
 > *"Não ensinamos a colecionar ferramentas. Formamos profissionais para sair da curiosidade sobre IA e entrar no mercado real: diagnosticar pequenas empresas, vender soluções simples, implementar assistentes personalizados e treinar clientes para vender mais, atender melhor e trabalhar com menos burocracia."*
 
@@ -14,7 +14,7 @@ Construído pela comunidade [arckhe.vip](https://arckhe.vip) e publicado em text
 
 - **Responsável e curador:** Nei Maldaner — 40 anos de TI, fundador do SISNEMA (100 mil profissionais de TI formados).
 - **Modelo:** 100% gratuito, open source. O programa não vende; o aluno vende.
-- **Distribuição:** comunidade arckhe.vip + plataforma https://linnoff88-dev.github.io/arckhe-profissional2027x + redes sociais (500k seguidores).
+- **Distribuição:** comunidade arckhe.vip + plataforma https://linnoff88-dev.github.io/arckhe-profissional2027x/ + redes sociais (500k seguidores).
 - **Método:** **DPIA** — Diagnosticar → Processar → Instruir → Automatizar, com Acompanhamento como loop externo de manutenção.
 - **Duração:** 10–12 semanas, ~100 horas.
 - **Certificação:** mediante entrega de 1 diagnóstico pago real + 1 piloto em PME real.
